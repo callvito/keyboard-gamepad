@@ -1,0 +1,38 @@
+{
+  "toggle_key": "f8",
+  "quit_key": "f9",
+  "mouse_to_right_stick": true,
+  "mouse_sensitivity": 0.005,
+  "mouse_decay_ms": 70,
+  "mouse_invert_y": false,
+  "left_stick": {
+    "up": "w",
+    "down": "s",
+    "left": "a",
+    "right": "d"
+  },
+  "dpad": {
+    "up": "up",
+    "down": "down",
+    "left": "left",
+    "right": "right"
+  },
+  "buttons": {
+    "space": "A",
+    "e": "B",
+    "r": "X",
+    "f": "Y",
+    "q": "LB",
+    "g": "RB",
+    "1": "BACK",
+    "2": "START",
+    "3": "GUIDE",
+    "4": "L3",
+    "5": "R3"
+  },
+  "mouse_buttons": {
+    "left": "RT",
+    "right": "LT",
+    "middle": "R3"
+  }
+}
